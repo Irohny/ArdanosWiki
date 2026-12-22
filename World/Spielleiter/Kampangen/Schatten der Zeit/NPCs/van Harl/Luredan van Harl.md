@@ -9,10 +9,11 @@ tags: []
 zeit_text:
 zeit_von_jahr:
 zeit_bis_jahr:
-erstellt:
-geaendert: 2026-11-01
+erstellt: 2026-11-14
+geaendert: 2026-12-06
 sichtbarkeit: []
 ---
+![[LurendanVanHarl.jpg|300]]
 - **Rufname / Beiname:**
 - **Titel / Amt:** [[General]]
 - **Haus / Dynastie:** [[van Harl]]
@@ -37,14 +38,17 @@ sichtbarkeit: []
 ## Ziele
 
 ## Plot-Hooks
+- Stirbt in der [[Schlacht um Odemhall]] durch [[Hector]] (Rache für Hectors Bruder Olaf und die 7. Vorhut). Sein Tod zieht den Zorn des Hauses [[van Harl]] auf Hector: [[Elgrin van Harl]] und [[Seressa van Harl]] lassen ihn suchen und jagen.
+- Mit Luredans Tod (und dem Tod von [[Ser Vakor]] im Arc [[Siegel der Ordnung]]) verlieren die Rebellen ihre Kommandanten im Feld und fallen langsam zurück (siehe [[Kriegssystem]]).
 
 ## Geheime Informationen
 - Hat seine Kriegsniederlage durch Fälschung von Berichten verschleiert und wurde später sogar befördert.
 - Strebt militärischen Ruhm und politische Macht an – träumt davon, **[[Valatheris]]** eines Tages zu erobern und in eine glorreiche Kriegshauptstadt zu verwandeln.
 - Weiß, dass sein Vater [[Elgrin van Harl]] einen Pakt mit einem mächtigen Verbündeten geschlossen hat, kennt dessen Identität aber nicht.
 - Hat keinerlei Erinnerung an [[Hector]].
+- Ahnt nicht, dass [[Bruder Markus]] sein Halbbruder ist (Sohn von [[Elgrin van Harl]]).
 ## Kampfwerte
-
-🔶 Vorschlag (nicht kanonisch): Kampfwerte für 4 Spieler der Stufe 4 siehe [[Luredan van Harl (Kampfwerte)]] im Bestiarium. *(Die frühere Version für Stufe 6–8 wurde ersetzt.)*
+-  [[Luredan van Harl (Kampfwerte)]] 
 
 ---
+

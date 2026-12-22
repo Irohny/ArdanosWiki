@@ -11,17 +11,17 @@ zeit_text:
 zeit_von_jahr:
 zeit_bis_jahr:
 erstellt: 2026-11-01
-geaendert: 2026-11-01
-stufe: "2 (450 EP)"
-volk: "Mensch"
-gesinnung: "Rechtschaffen Neutral"
+geaendert: 2026-11-10
+stufe: "2"
+volk: Mensch
+gesinnung: Rechtschaffen Neutral
 ruestungsklasse: 16
 grundlage: "#Homebrew"
 sichtbarkeit: []
 ---
-# Elitekämpfer 🔶
+# Elitekämpfer
 - **Grundlage:** #Homebrew
-- **Stufe/Herausfordungsgrad:** 2 (450 EP)
+- **Stufe/Herausfordungsgrad:** 2
 - **Volk:** Mensch
 - **Herkunft:** [[Drakmora]], Heer der [[van Harl]]s
 - **Klasse:** Krieger

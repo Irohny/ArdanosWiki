@@ -17,7 +17,7 @@ ruestungsklasse: 19
 grundlage: "#Homebrew"
 sichtbarkeit: []
 ---
-![[Malvurax.jpeg|200]]
+![[lordmulvarax.jpg|200]]
 _[[Francisko de Goyar]], um 2480 n.d.D._
 
 - **Grundlage:** #Homebrew

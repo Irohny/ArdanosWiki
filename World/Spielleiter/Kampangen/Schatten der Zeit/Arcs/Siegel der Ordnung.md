@@ -10,7 +10,7 @@ zeit_text:
 zeit_von_jahr:
 zeit_bis_jahr:
 erstellt: 2026-11-02
-geaendert:
+geaendert: 2026-11-14
 sichtbarkeit: []
 ---
 ## [[Siegel der Ordnung]]
@@ -33,7 +33,15 @@ Die Schergen des Zeitdiebs [[Ser Vakor]] und [[Luredan van Harl]] fanden heraus,
 
 # Zukunft
 - [[Hector]] litt schon als einfacher Soldat unter dem Wahn des [[van Harl]]s und schwor Ewige Rache, als sein Bruder deswegen starb. Er kann in diesem Arc seine Rache ausleben
-- [[Bruder Markus]] ein Mönch des Bizeptiner Ordens und Basdard Sohn von [[Elgrin van Harl 1]] (ohne es zu wissen) muss damit klarkommen, dass sein Kloster zerstört und viele seiner Freunde ermordet wurden
+- [[Bruder Markus]] ein Mönch des Bizeptiner Ordens und Basdard Sohn von [[Elgrin van Harl]] (ohne es zu wissen) muss damit klarkommen, dass sein Kloster zerstört und viele seiner Freunde ermordet wurden
 - Die Gruppe findet in den Ruinen des Klosters die Aufzeichnungen von [[Arn'Old]] und erfährt die wahre Geschichte über [[Milo von Kroton]]. 
 - Sie finden heraus wo die [[Maske der ersten Täuschung]] liegt und brechen ausversehen das Siegel
 - Die Begegnung des [[van Harl]] mit [[Hector]] wird bei einer Belagerungschlacht stattfinden bei dem die Gruppe die letzten Lebenden Bizeptiner retten soll und die kleine Stadt verteidigen soll
+
+## Entscheidungen (Stand 2026-11-14)
+- [[Luredan van Harl]] stirbt bereits in der [[Schlacht um Odemhall]] durch [[Hector]]. Er ist für Hector der wichtigere Feind als [[Elgrin van Harl]], da er den Tod von Hectors Bruder und der Kameraden zu verantworten hat.
+- Nach Luredans Tod wird [[Hector]] von der Familie [[van Harl]] gesucht, um sich für den Tod von Luredan zu rächen. Die Rache kehrt sich um: Hector ist vom Rächer zum Gejagten geworden.
+- [[Bruder Markus]] ist der uneheliche Sohn von [[Elgrin van Harl]] (nicht von Luredan) und damit Halbbruder des getöteten Luredan.
+- [[Ser Vakor]] stirbt im Kampf um die [[Maske der ersten Täuschung]].
+- Nach dem Tod von Luredan und Vakor fallen die Truppen der Rebellen, die bisher auf dem Vormarsch sind, langsam zurück (siehe [[Kriegssystem]] und [[Kreigsbereichte]]).
+

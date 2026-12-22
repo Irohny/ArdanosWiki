@@ -27,7 +27,7 @@ sichtbarkeit: []
 - **Verknüpfte NPCs:** [[Roderic Marith]], [[Bruder Calen Wellenruh]]
 - **Bekannt für:** Disziplin, Pflichterfüllung, politische Vorsicht
 - **Erste Erwähnung:** Mord und Verlobung
-- **Tags:** #[[Tiravor]] #[[hauptmann]] #garnison
+- **Tags:** #[[Tiravor]] #[[Hauptmann]] #garnison
 
 ## Beschreibung und Auftreten
 

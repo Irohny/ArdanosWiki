@@ -2,23 +2,25 @@
 typ: Hilfsmittel
 status: DM
 kampagne:
-geschichten:
+  - "[[Schatten der Zeit]]"
+  - "[[Schlacht um Odemhall]]"
+  - "[[Vor dem ewigen Packt]]"
 region:
 tags: []
 zeit_text:
 zeit_von_jahr:
 zeit_bis_jahr:
 erstellt: 2026-11-01
-geaendert:
+geaendert: 2026-11-10
 sichtbarkeit: []
 ---
 - Monster/ Soldate usw in die [[Schlacht um Odemhall]] defineiren
 - Innoviety:
-	- Monster von Bild in Markdown
+	- [[Monster]] von Bild in Markdown
 	- Encounter Balancing
 	- Charackter erstellung
 	- NPC erstellung
-	- Session Leitung
+	- [[Session]] Leitung
 	- 
 - **Maps:**
 	- [[Orchideenkeller]]
@@ -28,28 +30,20 @@ sichtbarkeit: []
 	- [[Wurzelfurt]]
 	- [[Odemhall]]
 	- Fluchttunnel
-	- Ahnenturm in [[odemhall]]
+	- Ahnenturm in [[Odemhall]]
 
 ### [[Weg nach Odemhall]]
 
 1. **Reisekarte [[Nebelhafen]] → [[Odemhall]]** (Übersicht, kein Raster)
     - Die Route durch [[Drakmora]] mit [[Rabenforst]] und [[Schattenholz]], den Grenzposten, der Straße des Wagenzugs, dem Bachbett des Boten, [[Odemhall]] auf der Anhöhe und dem Waldweg nach [[Valatheris]].
     - Markiere die Orte der vier Szenen und den Verlauf des Belagerungsrings.
-2. **Ausgebrannter Grenzposten** (Battlemap)
-    - Verbrannte Waldlichtung mit den Ruinen des Wachpostens, Keller mit den drei versteckten Soldaten, Patrouillenweg, Deckung und Schleichwege (Trümmer, Gebüsch).
-3. **Hinterhalt am Wagenzug** (Battlemap)
-    - Schlammiger Waldweg mit Engstelle, Böschungen und Gräben, dem schweren Wagen und Platz für Zugpferde und Begleitsoldaten.
-    - Gute Stellen für Festfahren und Überfall markieren.
-4. **Trockenes Bachbett (Bote)** (Battlemap)
-    - Bachbett mit Dickicht, Hängen und Felsen als Versteck für den Boten.
-    - Die Einfallsrichtung der Verfolger (Kundschafter und Reiter) und eine freie Fläche für die Reiterattacke markieren.
-5. **Belagerungsring von außen** (Übersichtskarte mit Raster)
+2. **Belagerungsring von außen** (Übersichtskarte mit Raster)
     - [[Odemhall]] oben, darunter Gräben, Palisaden, Zeltlager, die Wachposten und der Turm des Spähers.
     - Eingezeichnet sind der Hof der Gerberei, der Kanaleingang und das Gerbertor mit dem schwach besetzten Abschnitt.
-6. **Hof der Gerberei** (Battlemap)
+3. **Hof der Gerberei** (Battlemap)
     - Zerstörter Hof außerhalb der Mauer mit dem eisernen Sperrbalken, Lager in der Nähe und Fluchtwegen.
     - Die Karte wird später im **Fluchtszenario** erneut benutzt (dort Szene 7, mit dem Spürtrupp). Zeichne den Hof deshalb so, dass er in beiden Zuständen funktioniert.
-7. **Kanal unter [[Odemhall]]** (Battlemap, Streifenkarte)
+4. **Kanal unter [[Odemhall]]** (Battlemap, Streifenkarte)
     - Enger, knietief überfluteter Tunnel mit Engstellen und dem inneren Gitter, das nur von außen zu öffnen ist.
     - Er mündet in den Kellern der Gerberei. Für die Kreatur ([[Aschenhetzer]]) eine Nische einplanen.
 
@@ -97,3 +91,5 @@ sichtbarkeit: []
 - **Verteidigungs-Tracker:** Ein Blatt mit Mauer (M), Turm (T), Moral (V), Brand (B) und Verteidigern (D) plus Aufgabenliste.
 - **Zeitleiste der Belagerung:** Tag 1 bis 4 mit dem Entsatz der [[Weitenreiter]], damit die Spieler den Countdown sehen.
 
+---
+ich habe jetzt folgenden story strang und weiß nicht genua, was die beste version ist. der kleriker hat nun den packt geschlossen um einem mönch aus der gruppe zu helfen, dessen kloster zerstört wue un seine geflohenden brüder nun in einer belagerten stadt feststecken. die gruppe ist nun los um den mönchen zu helfen. es stellt sich heraus, dass die soldaten, die das kloster zerstört haben von einem [[General]] sind, dem (und dessen familie) der paladin der gruppe den tod geschworen hat (eid der rahce), da der [[General]] ihn und seine einheit in der vergangenheit in den tod geschickt hatte. der generl und seine familie, lord mlvrax arbeiteen beide für den eigentlich strippen zieher im hintergrund. eigentlich arbeitet der mit dem genral noch ein anderer dämon ser varkor. ich hatte zum einen überlegt vakor an der stelle zu streichen um direkt mulvrax zu nutzen um den pckt des klerikers nicht zu lange offen zu lassen oder knn das in einem anderen arc erst wieder auftauchen? zum anderen überlege ich den [[General]] aus der paladin geschichte durch einen anderen aus der familie zu ersetzen um die rache etwas länger anzuhalten. der grund warum die bösen das kloster zerstört haben, war, dass sie ienes von 5 artefakten fü den drahtzieher gesucht hatten, auf das im kloster hinweise verteckt lagen

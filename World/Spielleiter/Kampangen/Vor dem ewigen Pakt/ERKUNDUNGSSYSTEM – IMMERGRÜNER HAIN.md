@@ -32,13 +32,13 @@ sichtbarkeit: []
 ---
 
 ## 🌲 REGIONSTYPEN
-| Typ | DC | Tempo |
-|-----|----|------|
-| Lichter Wald | 10 | Schnell |
-| Dichter Wald | 13 | Normal |
-| Nebelwald | 15 | Langsam |
-| Sumpf/Moor | 15 | Langsam |
-| Uralter Wald | 17 | Sehr langsam |
+| Typ          | DC  | Tempo        | Wurf  |
+| ------------ | --- | ------------ | ----- |
+| Lichter Wald | 10  | Schnell      | 1-4   |
+| Dichter Wald | 13  | Normal       | 5-8   |
+| Nebelwald    | 15  | Langsam      | 9-12  |
+| Sumpf/Moor   | 15  | Langsam      | 13-16 |
+| Uralter Wald | 17  | Sehr langsam | 17-20 |
 
 ---
 

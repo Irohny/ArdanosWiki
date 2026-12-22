@@ -45,3 +45,9 @@ sichtbarkeit: []
 |Gruppe unterliegt|Rhogar greift ein, Rückzug in den Turm. Weiter mit [[4 Rückzug zum Ahnenturm]], R beginnt bei 2.|
 
 Danach: Nachspiel (siehe unten in [[6 Kampf im Turm oder Marktplatz]]).
+
+
+---
+
+## ℹ️ Anpassung (Stand 2026-11-14)
+Luredan flieht oder wird hier nicht gefangen genommen, sondern **stirbt in dieser Schlacht durch [[Hector]]**. Das ersetzt den Ausgang „Luredan flieht oder wird gefangen genommen" aus der Tabelle oben und das „Luredan ist geflohen oder gefangen" im Nachspiel von [[6 Kampf im Turm oder Marktplatz]]. Folge: Das Haus [[van Harl]] ([[Elgrin van Harl]], [[Seressa van Harl]]) lässt Hector suchen und jagen, um Luredans Tod zu rächen. Die Rebellen fallen nach Luredans und Vakors Tod langsam zurück (siehe [[Kriegssystem]]).

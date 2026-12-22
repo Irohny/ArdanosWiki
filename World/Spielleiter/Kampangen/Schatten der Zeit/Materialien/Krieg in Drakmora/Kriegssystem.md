@@ -8,7 +8,7 @@ tags: []
 zeit_text:
 zeit_von_jahr:
 zeit_bis_jahr:
-erstellt:
+erstellt: 2026-11-11
 geaendert:
 sichtbarkeit: []
 ---
@@ -66,3 +66,16 @@ Diplomatie = (ANG W6 - VER W6) + Bonus + Drohungen ((ANG Truppen - VER Truppen)/
 | > 5       | Großer Erfolg | Loyalität +2                              |
 
 
+
+
+---
+
+## ℹ️ Rückzug der Rebellen nach dem Tod von Luredan und Vakor (Stand 2026-11-14)
+Kanon: Nach dem Tod von [[Luredan van Harl]] (Schlacht um [[Odemhall]]) und [[Ser Vakor]] (Kampf um die [[Maske der ersten Täuschung]]) fallen die Truppen der Rebellen, die bei den Kriegsberichten (siehe [[Kreigsbereichte]], 1.–6. Bericht) auf dem Vormarsch sind, langsam zurück. Zum Stand des 6. Berichts halten die Rebellen den Osten, [[Eisenmark]], [[Klingensteppe]], [[Schattenholz]], [[Donnermoor]], [[Blutheide]] und [[Drachenwacht]] und halten den Belagerungsring um [[Valatheris]]; der Westen (inkl. Schimmerklippe und Nebelkliff) steht geschlossen gegen sie.
+
+🔶 Vorschlag (nicht kanonisch) zur Umsetzung im Kriegssystem:
+- **Luredan tot:** Moral der Rebellen −2 in den Regionen, die vom Klan [[van Harl]] gehalten werden ([[Schwarzhall]], [[Nebelsteppe]], [[Feuerfeld]], [[Drachenwacht]]), in allen anderen Rebellenregionen −1.
+- **Vakor tot:** weiterer Moral-Malus −1 in allen Rebellenregionen. Die Rebellen verlieren ihre Verbindung zum Zeitdieb, ihr Einkommen (Schritt 1) ist für 2 Runden halbiert.
+- **Danach 3 Runden lang:** Ereigniswurf der Rebellen mit −1 (Seuche und Deserteure werden häufiger). Diplomatie: Rebellen haben Nachteil bei Versuchen gegen Neutrale.
+- **Langsamer Rückzug statt Zusammenbruch:** Rebellen geben pro Runde höchstens 1 Region auf. Reihenfolge nach Moral (niedrigste zuerst), zuerst endet der Druck auf [[Valatheris]] (Belagerungsring zieht ab), dann fallen [[Schattenholz]], [[Klingensteppe]] und [[Eisenmark]], zuletzt der Kern ([[Schwarzhall]], [[Rabenforst]]).
+- Kämpfe laufen weiter nach der normalen Truppentabelle; der Rückzug zeigt sich vor allem durch Moral und fehlende Verstärkung, nicht durch festgelegte Ergebnisse.

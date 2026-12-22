@@ -1,46 +1,18 @@
 ---
 typ: Session
-status: vorbereitet
+status: kanon
 kampagne:
   - "[[Schatten der Zeit]]"
 region:
-  - "[[Mariven]]"
 tags: []
 zeit_text:
-zeit_von_jahr: 2486
+zeit_von_jahr:
 zeit_bis_jahr:
-erstellt: 2026-11-02
-geaendert: 2026-11-02
-sichtbarkeit: []
+erstellt: 2026-12-04
 ---
-**Startdatum:** Fortsetzung von [[Kapitel 2 Session 6]] (gleiche Nacht, im Tunnel unter dem Lagerhaus)
-**Enddatum:** -
+**Startdatum: (Mittag) 28 (Gnadentag) Licht (Frühling) 2486 n.d.D.**
+**Enddatum (Abend) 28 (Gnadentag) Licht (Frühling) 2486 n.d.D.**
 
-## Quest: Das Ritual unter dem Hospiz
-![[Das Ritual unter dem Hospiz]]
+[[Hector]] verhört die Gefangenen und köpft sie anschließend. Er möchte nun mit [[Bruder Markus]] nach [[Odemhall]] reisen. Auf dem Weg durch den Wald trifft die Gruppe auf einen Trupp Soldaten von Lurendan [[van Harl]], die drei Katapulte begleiten. Die Gruppe bereitet einen Hinterhalt mit einem Steinrutsch und den Rauchgranaten vor und greift den Tross an. Die Soldaten werden besiegt, einer wird gefangen genommen und zwei Anführer entkommen.
 
----
-
-## Kampangen Extras
-Diese Punkte gehören nicht in den Oneshot [[Wunderheiler von Nebelhafen]], sondern verbinden ihn mit [[Schatten der Zeit]].
-
-#### Zera und ihre Verbündeten
-- Im Gespräch im Keller ([[Das Gespräch im Keller]]) sagt Zera statt „Mein Verfolger“: „**[[Selvian Korth]]** ist in der Stadt und darf mich nicht finden.“
-- Zeras Angebot wird personalisiert: „Wie viele Fremde würdet ihr opfern, um euren verletzten Freund ([[Gnodomir]]) zu retten? Oder soll er ein Teil der Schatten eurer Freundin **Bartholdy** werden?“
-
-#### Der Zeitdieb
-- In Eldrins Notizen steht der wiederkehrende Name **„Der Zeitdieb“** ([[Nachspiel]]).
-- Zera war niemals nur eine Versuchung. Sie war kalt und berechnend und nutzte Eldrin und seine Magie, um sich und ihre Verbündeten zu stärken und mächtiger zu machen.
-
-#### Im Keller von [[Eldrins Hospitz]]: Shien Valtrok
-[[Shien Valtrok]] taucht auf: „[[Vishuda]], was machst du hier? Wo ist Zera hin?“
-- Er ist auf der Suche nach Zera, da er glaubt, dass sie einer dunklen Verschwörung angehört, die auch für die [[Tashiro'en]] gefährlich werden könnte.
-- Diese Verschwörung hat auch Verbündete bei den [[Tashiro'en]].
-- Er glaubt, dass der Krieg in [[Drakmora]] auch mit dieser Verschwörung zusammenhängt.
-- Er hat herausgefunden, dass die Verschwörer es auch auf die Aufzeichnungen von [[Edran Tiefstrom]] abgesehen haben. Daher hat er sich mit [[Elaena Silberhand]] zusammengetan, um die Aufzeichnungen zu finden, die mit ihrem Vater verschwunden sind.
-
-#### Der Brief
-- Nach dem Finale bekommt [[Bruder Markus]] den Brief von [[Bruder Dirk]]: [[Brief Dirk an Markus]].
-
----
-**Weiter mit:** [[Next 1 Reise durch Drakmora]]
+In dem Kampf nimmt es [[Hector]] mit drei Gegnern auf, während [[Gnodomir]] eines der Katapulte nutzt um die Feine mit ihren eigenen Waffen zu schlagen. [[Vishuda]] nutzt die Schatten der Rauchbombe um skrupelos zuzuschlagen. [[Bruder Markus]] teilt wild aus und streckt einen der Soldaten nieder.

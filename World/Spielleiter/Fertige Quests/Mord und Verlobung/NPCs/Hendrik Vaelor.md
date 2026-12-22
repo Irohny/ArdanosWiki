@@ -27,7 +27,7 @@ sichtbarkeit: []
 - **Verknuepfte NPCs:** [[Eldric Feldhain]]
 - **Bekannt fuer:** Handelsroutine, pragmatische Vorsicht, brauchbare Ortskenntnis
 - **Erste Erwaehnung:** Mord und Verlobung
-- **Tags:** #haendler #reise #[[lumaros]]
+- **Tags:** #haendler #reise #[[Lumaros]]
 
 ## Beschreibung und Auftreten
 

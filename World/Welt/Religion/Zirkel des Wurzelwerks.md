@@ -28,7 +28,7 @@ Der Name „[[Wurzelwerk]]" verweist auf die Existenzebene [[Wurzelwerk]].
 - **Heilige Lichtungen** im [[Dämmerwald]] und anderen alten Wäldern.
 - **Steinkreise** auf Hügeln und Feldern in [[Elmrath]], an der [[Schwarzklamm]]-Flanke und in der [[Rabenmark]].
 - **[[Ährenhalle]]** in [[Goldähr]]: offener Erntetempel mit Innenhof, alten Obstbäumen, Kräuterbeeten und heiligem Quell. Bauern bringen die ersten Ähren dar.
-- **Tempel in [[Lorathiel]]:** Baum **Sylvael'Thir**, [[Heiligtum]] der Waldelfen und Sitz von [[Loravain Elaris]].
+- **Tempel in [[Lorathiel]]:** Baum **Sylvael'Thir**, [[Heiligtum]] der Waldelfen und Sitz von [[Luravain Elaris]].
 
 ## Glaubensleben
 

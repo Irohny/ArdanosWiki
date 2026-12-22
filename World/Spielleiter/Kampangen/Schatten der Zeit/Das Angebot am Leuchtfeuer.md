@@ -161,12 +161,11 @@ Der Spieler soll misstrauisch werden dürfen. Die Schwierigkeitsgrade sind Vorsc
 [[Gnodomir]] erhält diese Fähigkeiten dauerhaft. Sie bleiben auch dann, wenn er das Angebot ablehnt.
 
 - **Spinnenklettern.** Du hast eine Kletterbewegungsrate gleich deiner Laufbewegungsrate. Außerdem kannst du dich ab der 3. Stufe an senkrechten Flächen nach oben, unten und seitwärts sowie kopfüber an Decken bewegen, wobei deine Hände frei bleiben.
-- **Vampirbiss.** Dein Fangzahnbiss ist eine natürliche Waffe, die als einfache Nahkampfwaffe zählt, mit der du geübt bist. Du addierst deinen Konstitutionsmodifikator auf Angriffs- und Schadenswürfe mit dem Biss. Der Biss verursacht bei einem Treffer 1W4 Stichschaden. Solange du die Hälfte oder mehr deiner Trefferpunkte verloren hast, hast du Vorteil auf Angriffswürfe mit diesem Biss. Wenn du mit dem Biss eine Kreatur triffst, die weder Konstrukt noch Untoter ist, kannst du dich auf eine der folgenden Weisen stärken:
+- **Vampirbiss.** Dein Fangzahnbiss ist eine natürliche Waffe, die als einfache Nahkampfwaffe zählt, mit der du geübt bist. Du addierst deinen Konstitutionsmodifikator auf Angriffs- und Schadenswürfe mit dem Biss. Der Biss verursacht bei einem Treffer 1W4 Stichschaden.  Wenn du mit dem Biss eine Kreatur triffst, die weder Konstrukt noch Untoter ist, kannst du dich auf eine der folgenden Weisen stärken:
   - Du gewinnst Trefferpunkte in Höhe des verursachten Schadens zurück.
-  - Du erhältst einen Bonus auf deinen nächsten Attributs- oder Angriffswurf, gleich dem verursachten Schaden.
 
   Du kannst dich so oft mit dem Biss stärken, wie dein Übungsbonus beträgt. Alle verbrauchten Anwendungen kehren nach einer langen Rast zurück.
-- **Blutdurst (Vorschlag):** Der Anblick frischen Bluts oder der Verlust der Hälfte der Trefferpunkte kann einen Weisheitsrettungswurf (SG 12) erfordern, um nicht über das Opfer herzufallen. Der SL setzt das nur an dramatischen Stellen ein.
+- **Blutdurst:** Der Anblick frischen Bluts oder der Verlust der Hälfte der Trefferpunkte kann einen Weisheitsrettungswurf (SG 12) erfordern, um nicht über das Opfer herzufallen. Der SL setzt das nur an dramatischen Stellen ein.
 
 ## Folgen und Ausblick
 

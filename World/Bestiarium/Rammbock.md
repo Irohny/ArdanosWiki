@@ -19,9 +19,9 @@ ruestungsklasse: 16
 grundlage: "#Homebrew"
 sichtbarkeit: []
 ---
-# Rammbock 🔶
+# Rammbock 
 - **Grundlage:** #Homebrew
-- **Stufe/Herausfordungsgrad:** 1 (200 EP, als Hindernis)
+- **Stufe/Herausfordungsgrad:** 1 
 - **Volk:** Objekt (Belagerungsgerät)
 - **Herkunft:** [[Drakmora]], Heer der [[van Harl]]s
 - **Klasse:**

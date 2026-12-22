@@ -5,76 +5,41 @@
   "showAttachments": false,
   "hideUnresolved": true,
   "showOrphans": false,
-  "collapse-color-groups": false,
+  "collapse-color-groups": true,
   "colorGroups": [
     {
-      "query": "path:Kaiserreich/Drakmora  ",
+      "query": "path:Ardanos  ",
       "color": {
         "a": 1,
         "rgb": 14701138
       }
     },
     {
-      "query": "path:Kaiserreich/Mariven  ",
+      "query": "path:Bestiarium  ",
       "color": {
         "a": 1,
-        "rgb": 14701138
-      }
-    },
-    {
-      "query": "path:Kaiserreich/Schwarzklamm  ",
-      "color": {
-        "a": 1,
-        "rgb": 14701138
-      }
-    },
-    {
-      "query": "path:Kaiserreich/Elmrath  ",
-      "color": {
-        "a": 1,
-        "rgb": 14701138
-      }
-    },
-    {
-      "query": "path:Kaiserreich/Vaylen  ",
-      "color": {
-        "a": 1,
-        "rgb": 14701138
-      }
-    },
-    {
-      "query": "path:Mythologie  ",
-      "color": {
-        "a": 1,
-        "rgb": 5419488
-      }
-    },
-    {
-      "query": "path:Kaiserreich/Geschichte  ",
-      "color": {
-        "a": 1,
-        "rgb": 5431380
+        "rgb": 14725458
       }
     },
     {
       "query": "path:Tranksammlung  ",
       "color": {
         "a": 1,
-        "rgb": 0
+        "rgb": 11657298
       }
     },
     {
-      "query": "path:Charakter  ",
+      "query": "path:Welt  ",
       "color": {
         "a": 1,
-        "rgb": 14718802
+        "rgb": 5431378
       }
     },
     {
-      "query": "path:Gruppen  ",
+      "query": "path:",
       "color": {
         "a": 1,
-        "rgb": 5431406
+        "rgb": 5431473
       }
     }
   ],
@@ -88,6 +53,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.2868628016054973,
-  "close": true
+  "scale": 0.30512708142211914,
+  "close": false
 }

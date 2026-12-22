@@ -17,7 +17,7 @@ ruestungsklasse: 16
 grundlage: "#Homebrew"
 sichtbarkeit: []
 ---
-![[ZeraFluesterin.jpeg|200]]
+![[ZeraPerpetua.jpg|200]]
 _[[Odelin Redonne]], um 2478 n.d.D._
 
 - **Grundlage:** #Homebrew

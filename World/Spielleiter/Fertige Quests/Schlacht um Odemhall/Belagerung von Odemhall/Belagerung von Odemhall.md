@@ -15,7 +15,7 @@ geaendert: 2026-10-31
 sichtbarkeit: []
 ---
 # Start der Belagerungssession
-In [[Odemhall]], das fast komplett zerstört wurde, ist nur noch eine kleine Garnison zur Verteidigung abgestellt (ca. 15 Soldaten + die 5 bekannten NPCs und die 5 Bizeptiner).
+In [[Odemhall]], das fast komplett zerstört wurde, ist nur noch eine kleine Garnison zur Verteidigung abgestellt (ca. 15 Soldaten + die 5 bekannten NPCs und die 6 Bizeptiner).
 
 Die Gruppe kommt in den Ahnenturm zu einer Ratssitzung der 5 NPCs und kann die Botschaft vom bevorstehenden Angriff (falls gefunden) vortragen. Der Rat beauftragt die Gruppe zu helfen, um die Stadt und die Bizeptiner zu verteidigen. 
 

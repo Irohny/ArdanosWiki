@@ -17,7 +17,7 @@ ruestungsklasse: 16
 grundlage: "#Homebrew"
 sichtbarkeit: []
 ---
-![[SerValkor.jpeg|200]]
+![[SerVarker.jpg|300]]
 _[[Francisko de Goyar]], um 2480 n.d.D._
 
 - **Grundlage:** #Homebrew 

@@ -8,7 +8,7 @@ tags: []
 zeit_text:
 zeit_von_jahr:
 zeit_bis_jahr:
-erstellt:
+erstellt: 2026-11-07
 geaendert:
 sichtbarkeit: []
 ---
@@ -29,7 +29,7 @@ Zur gleichen Zeit hat [[Selene Drachenruf]] Erzmagierin der Vorhersehung eine Vi
 
 [[Selvian Korth]] geht ein Bündnis mit [[Elaena Silberhand]] ein, die die Tochter von [[Candamir Silberhand]] ist, der ein guter Freund seines Kammeraden [[Edran Tiefstrom]] war. Sie hilft ihm beim Attentat auf den [[Reodemus]] mit Informationen vom Kaiserhof und er hilft ihr bei der Suche nach ihrem Vater.
 
-Zusammen finden sie tatsächlich Informationen über das verschwinden von [[Candamir Silberhand]] und [[Edran Tiefstrom]]. Diese Funde bringen die Geschichte ins Rollen, da [[Reodemus]] davon erfährt und nun zum handeln gezwungen ist. Er setzt [[Lady Seress]] und [[Vaelor Drenn]] auf die Suche nach [[Elaena Silberhand]] an. Er befiehlt [[Zera Peretupa]] den Gerüchten um [[Blutgräfin Bartholdy]] nachzugehen um weitere Verbündete im Kampf gegen [[Selvian Korth]] zu gewinnen. Zusammen sollen sie den Spuren [[Selvian Korth]] nachgehen und herausfinden was er die Jahre lang im [[Kaiserreich/Elmrath/Regionen/Dämmerwald/Dämmerwald]] getrieben hat und den [[Samen der Sonne]] suchen. Um Chaos und Verwirrung zu stiften und um endlich auch mehr Informationen über [[Milo von Kroton]] und die [[Maske der ersten Täuschung]] zu bekommen befiehlt er [[Luredan van Harl]] und [[Ser Vakor]] ein Bündnis mit den [[Reitervölker der Aschenweite]] einzugehen und das Fürstentum [[Drakmora]] in einen Krieg zu stützen. Die anderen sollen sich, da nun Chaos herrscht auf auf die Suche machen um die restlichen Artefakte für das [[Ritual des letzten Krieges]] zu suchen.
+Zusammen finden sie tatsächlich Informationen über das verschwinden von [[Candamir Silberhand]] und [[Edran Tiefstrom]]. Diese Funde bringen die Geschichte ins Rollen, da [[Reodemus]] davon erfährt und nun zum handeln gezwungen ist. Er setzt [[Lady Seress]] und [[Vaelor Drenn]] auf die Suche nach [[Elaena Silberhand]] an. Er befiehlt [[Zera Peretupa]] den Gerüchten um [[Blutgräfin Bartholdy]] nachzugehen um weitere Verbündete im Kampf gegen [[Selvian Korth]] zu gewinnen. Zusammen sollen sie den Spuren [[Selvian Korth]] nachgehen und herausfinden was er die Jahre lang im [[Dämmerwald]] getrieben hat und den [[Samen der Sonne]] suchen. Um Chaos und Verwirrung zu stiften und um endlich auch mehr Informationen über [[Milo von Kroton]] und die [[Maske der ersten Täuschung]] zu bekommen befiehlt er [[Luredan van Harl]] und [[Ser Vakor]] ein Bündnis mit den [[Reitervölker der Aschenweite]] einzugehen und das Fürstentum [[Drakmora]] in einen Krieg zu stützen. Die anderen sollen sich, da nun Chaos herrscht auf auf die Suche machen um die restlichen Artefakte für das [[Ritual des letzten Krieges]] zu suchen.
 
 ---
 ![[Siegel des Lebens]]

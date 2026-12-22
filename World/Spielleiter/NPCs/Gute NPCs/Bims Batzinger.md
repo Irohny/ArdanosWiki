@@ -2,6 +2,7 @@
 typ: NPC
 status: draft
 kampagne:
+  - "[[Das Fass von Wurzelholm]]"
 region:
 tags: []
 zeit_text:
@@ -91,3 +92,6 @@ Er wird in vielen Dörfern als Wundertäter und in anderen als Scharlatan verehr
 ---
 ## Zitate
 - „Brüder! Schwestern! Und auch du da hinten mit dem Huhn – hört die Bimbatz-Wahrheit: Wer trinkt mit Sinn, verliert nie den Glauben. Und wer glaubt, der wird nicht nüchtern zurückbleiben!“
+
+
+---

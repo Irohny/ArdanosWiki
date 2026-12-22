@@ -18,4 +18,4 @@ _Erzmagierin des Pfades des Einflusses (Verzauberungsmagie)_
 - **Haltung:** Charmant, kontrolliert, ideologisch – glaubt an eine harmonische Ordnung.
 - **Beziehung:** Ihre Gespräche sind oft gefährlicher als Flüche.
 - **Lieblingszitat:** „Ein Schwert schneidet nur Fleisch. Worte schneiden das Herz.“
-- **Letzter Aufenthalt:** Im [[Kaiserreich/Elmrath/Regionen/Dämmerwald/Dämmerwald]] pflegt sie den Garten des Friedens
+- **Letzter Aufenthalt:** Im [[Dämmerwald]] pflegt sie den Garten des Friedens

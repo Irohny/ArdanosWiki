@@ -16,7 +16,7 @@ sichtbarkeit: []
 _[[Montagu Dawsen]], 2484 n.d.D._
 
 Schiff von [[Kapitän Havoc]]
-### [[Geschichten/Abenteuer/Macht der Blutrunen/Abenteuer/Kapitel 1|Kapitel 1]]:
+### [[Sagendarium/Abenteuer/Macht der Blutrunen/Abenteuer/Kapitel 1|Kapitel 1]]:
 * Die [[Windhexe]] liegt im Hafen von [[Luminara]]
 - Untergang im Sturm in [[session]] xx
 ### Crew

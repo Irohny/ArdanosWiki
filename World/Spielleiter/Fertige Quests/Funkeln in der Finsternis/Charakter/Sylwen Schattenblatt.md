@@ -15,5 +15,5 @@ sichtbarkeit: []
 ---
 **Rasse:** Elf
 **Leben** 2179 n.d.D. - 2435 n.d.D. (256)
-[[Kaiserreich/Elmrath/Regionen/Dämmerwald/Dämmerwald]], _Spürt alte Wege auf, misstraut dunklen Orten._
+[[Dämmerwald]], _Spürt alte Wege auf, misstraut dunklen Orten._
  

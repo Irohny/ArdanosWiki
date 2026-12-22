@@ -36,7 +36,7 @@ Ihr Leitspruch lautet:
 
 ## Der Erste Erbe
 
-[[Loravain Elaris]]  Gründer der Organisation.
+[[Luravain Elaris]]  Gründer der Organisation.
 
 In Wahrheit:
 - der Hohepriester von [[Lorathiel]]

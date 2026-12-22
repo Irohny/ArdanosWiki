@@ -24,7 +24,7 @@ sichtbarkeit: []
 - **Alter:**
 
 - **Verknüpfte Orte:** [[Lorathiel]]
-- **Verknüpfte NPCs:** [[Celynia Morgenblatt]], [[Loravain Elaris]]
+- **Verknüpfte NPCs:** [[Celynia Morgenblatt]], [[Luravain Elaris]]
 - **Bekannt für:** Stärke, Misstrauen, Loyalität
 - **Erste Erwähnung:** unbekannt
 - **Tags:**

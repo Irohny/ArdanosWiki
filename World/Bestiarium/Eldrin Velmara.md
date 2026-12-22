@@ -17,7 +17,7 @@ ruestungsklasse: 15
 grundlage: "#Homebrew"
 sichtbarkeit: []
 ---
-![[Eldrin Velmara.jpeg|200]]
+![[EldrinVelmara.jpg|200]]
 _[[Johann Sargenter]], um 2486 n.d.D._
 
 - **Grundlage:** #Homebrew 

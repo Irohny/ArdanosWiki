@@ -8,13 +8,12 @@ tags: []
 zeit_text:
 zeit_von_jahr:
 zeit_bis_jahr:
-erstellt:
-geaendert:
+erstellt: 2026-11-22
+geaendert: 2026-11-23
 sichtbarkeit: []
 ---
 # **1. Einstieg (Atmosphäre aufbauen)**
-
-Beschreibe langsam:
+**58 (Gluttag) Winde (Herbst) 552 n.d.D.**
 > „Es war eine mondlose Nacht. Der Nebel kriecht zwischen den Häusern hindurch und dämpft jedes Geräusch, dass an diesem Morgen kurz vor Sonnenaufgang durch die leeren Straßen hallt. Nur vereinzelte Laternen werfen schwaches, flackerndes Licht."
 
 Optional:
@@ -23,147 +22,60 @@ Optional:
 - wenig Bewegung im Dorf
 
 Position der Spieler:
-- **Paladin** und **Kleriker** ziehen durch die Straßen, da sie sich auf den Weg Richtung [[Erlenfurt]] machen wollten
+- @Nora Eichenpfad macht sich in den frühen Morgenstunden auf den Weg um die Ursache der Monsterüberfälle auf die Händler und die verschwundenen Jäger zu suchen.
+- Hexenmeister streift durch die Wälder und sucht den Weg in die Stadt
+- @[[Serak Veyn]] und **Kleriker** ziehen durch die Straßen, da sie sich auf den Weg Richtung @[[Erlenfurt]] machen wollten
 - **Barde** zieht alleine durch die Straßen, nachdem er eine schöne Nacht bei einer hübschen Frau verbracht hat
-- Der **Zauberer** kommt vom Friedhof zurück, da er in der Nacht dort kleine Experimente im Verborgenen gemacht hat
-
-> ℹ️ **Hinweis:** Der **Hexenmeister** ist in Session 1 nicht dabei. Er stößt erst in Session 2 zur Gruppe – je nachdem wie weit ihr in Session 1 kommt, entweder weil er ins Dorf nachkommt, oder weil die Gruppe ihn im Wald trifft (z. B. auf dem Weg Richtung Lorathiel). Alle Hexenmeister-Beats aus dem Akt-1-Leitfaden sind daher unten gestrichen/verschoben und werden in Session 2 nachgeholt.
-
-**[NEU]** Während Paladin und Kleriker durch die Straßen Richtung Erlenfurt ziehen, merkt der Paladin, wie die Nähe zur alten Heimat etwas in ihm aufwühlt – ein kurzer, unwillkürlicher Anflug von Zorn, wenn er an seinen Vater denkt. Kein Wort dazu nötig, nur eine kurze Beschreibung: Die Faust schließt sich unwillkürlich, der Kiefer verspannt sich. Ein kleiner, stiller Moment, bevor der Schrei die Stille zerreißt.
+- @[[Eins ol Gaun]] kommt vom Friedhof zurück, da er in der Nacht dort kleine Experimente im Verborgenen gemacht hat
 
 ---
-# **2. Der erste Hilfeschrei**
+# **2. erste Treffen**
+@Nora Eichenpfad ist am Waldrand unterwegs. Sie ist noch nicht tief in den Wald vorgedrungen, da hört sie ein knacken. Äste brechen und ein rascheln in den Büschen kann sie wahrnehmen. Es ist der Hexenmeister, den sie aus dem Dorf kennt. Zusammen gehen sie zum Dorf zurück. 
+
+@[[Eins ol Gaun]] streift durch die Gassen und hört über sich ein rascheln. Er sieht eine Gestalt aus einem Fenster klettern. Die Gestalt kommt vor ihnen auf den Boden. Es ist der Barde.
+
+@[[Serak Veyn]] und der Paladin laufen durch die Straßen in dem Dorf. Sie hören als ersten den Hilfeschrei des Schmieds.
+
+---
+# **3. Der erste Hilfeschrei**
 Dann abrupt:
 > „Ein Schrei zerreißt die Stille. Kurz darauf hört ihr Metall auf Metall – Kampfgeräusche."
 Pause.
 
-Der Kleriker und der Paladin hören den Schrei als erste, er kommt von dem Platz vor ihnen. Sie sehen dort wie ein Rudel wilder Hunde (ca. 5) einen Dorfbewohner angreift.
+Der Kleriker und der Paladin hören den Schrei als erste, er kommt von dem Platz vor ihnen. Sie sehen dort wie zwei @Mooshund den Dorfältesten @Berthold Auenmark bedrohen.
 
-Alle würfeln Initiative. Kleriker und Paladin sind bereits mitten im Kampf, Zauberer und Barde sind jeweils eine Aktion vom Platz entfernt und können sich zu dem Kampflärm und dem Schrei hinbewegen.
+Alle würfeln Initiative. Kleriker und @[[Serak Veyn]] sind bereits mitten im Kampf, Zauberer und Barde sind jeweils eine Aktion vom Platz entfernt und können sich zu dem Kampflärm und dem Schrei hinbewegen.
 
-Werden die restlichen Gruppenmitglieder (Zauberer, Barde) durch weitere Monster auf den Platz zusammengetrieben.
+@Überfall der Bestien
 
----
-## **3. Der Schmied**
-
-Dieser NPC ist dein Einstieg in die Welt.
-
-Er ist ein Schmied und kennt den Hexenmeister gut. Er erzählt der Gruppe, dass er auf dem Weg zur Schmiede war und von den Ungeheuern angegriffen wurde.
+Wer die toten Tiere genauer untersucht (Wahrnehmung oder Naturkunde, SG nach Belieben niedrig ansetzen), bemerkt feine, dunkle Äderchen unter dem Fell, die schwach pulsieren – wie eingefrorene schwarze Blitze. Keiner der Charaktere kann sie einordnen, aber es ist offensichtlich Magie, keine Krankheit. (Erster stiller Hinweis auf die Neumondrunen aus Akt 2 – noch nicht benennen, nur beschreiben.)
 
 Die Spieler merken an den Ungeheuern, dass diese nicht von Natur aus böse sind, sondern eigentlich ruhige Waldbewohner sind.
 
-**[NEU]** Wer die toten Tiere genauer untersucht (Wahrnehmung oder Naturkunde, SG nach Belieben niedrig ansetzen), bemerkt feine, dunkle Äderchen unter dem Fell, die schwach pulsieren – wie eingefrorene schwarze Blitze. Keiner der Charaktere kann sie einordnen, aber es ist offensichtlich Magie, keine Krankheit. (Erster stiller Hinweis auf die Neumondrunen aus Akt 2 – noch nicht benennen, nur beschreiben.)
-
-**[NEU]** Der Schmied erwähnt nebenbei, mit einem bitteren Unterton: „Die Ältesten im Dorf sagen, es sind die Waldelfen aus Lorathiel, die uns das antun. Weil wir roden, weil wir jagen. Ich weiß nicht, ob ich das glauben soll – aber die Angst ist da, seit die Nächte so still geworden sind." Das ist der erste Hinweis auf das Misstrauen zwischen Landbevölkerung und Waldelfen aus dem Akt-1-Überblick.
-
 ---
-## 4. Weitere Angriffe
+## **4. Der Dorfälteste**
 
-Weitere Schreie ertönen unweit der Gruppe. Lautes Kläffen ertönt. Weiterer Encounter mit den Hunden und einem Waldgeist. Gleiche Merkmale von Nekrose und Magie an den Monstern. Diesmal wurde ein Holzfäller angegriffen.
+Hexenmeister und @Nora Eichenpfad kennen den Dorfälteste @Berthold Auenmark sehr gut. Er erzählt der Gruppe, dass er auf dem Weg nach Hause war, da er in der Nacht mit @Maelis Tharn und @Lysander Grünblick gesprochen hatte, da der Händler @Rudolf Rebenhauer am Abend von [[Monster]] wie diesen überfallen wurde.
 
-**[NEU]** Der gerettete Holzfäller flucht direkt über „die Elfen und ihre Flüche" – ein zweiter, deutlicherer Beleg für die wachsende Stimmung im Dorf gegen die Waldelfen, diesmal unreflektiert und wütend statt zweifelnd wie beim Schmied. Guter Kontrast, um zu zeigen: Nicht alle im Dorf denken wie der Schmied.
+Der @Berthold Auenmark erwähnt nebenbei, mit einem bitteren Unterton: „Die Jäger im Dorf sagen, es sei der Wald, der sich wehrt. Weil wir roden, weil wir jagen. Ich weiß nicht, ob ich das glauben soll – aber die Angst ist da, seit die Nächte so still geworden sind." 
 
----
-## 5. Tag der Ruhe
-
-Die Gruppe wird als Dank für die zwei Rettungen im Rathaus der Stadt vom Bürgermeister empfangen und bekommt ein Geschenk vom Schmied (jeder eine Schmiederune). Abends wird ein kleines Bankett für die Gruppe abgehalten. (Hier können die Spieler sich kennenlernen und erste Bekanntschaften machen)
-
-**[NEU]** Jeder Spieler zieht dabei physisch eine zufällige Rune aus dem Beutel (Spielsteine). Werte und Bedeutung siehe [[Runenorakel]]. Der Schmied kann kurz erwähnen, dass jede Rune ihren eigenen Segen trägt und die Götter selbst entscheiden, wer welche erhält – das erklärt in der Fiktion, warum die Verteilung zufällig ist.
-
-**[NEU] Kleriker:** Beim Bankett bemerkt der Kleriker, wie sich Gespräche verstummen, wenn er sich nähert, und wie manche Blicke zu lange auf seinen Hörnern / seiner Tiefling-Erscheinung verweilen. Ein Kind wird von seiner Mutter sanft, aber bestimmt weggezogen, als es neugierig auf ihn zugehen will. Niemand sagt etwas offen Feindseliges – das Misstrauen ist leise, aber spürbar. Optional: Ein etwas angetrunkener Dorfbewohner murmelt „...als ob sowas Glück bringt" in Hörweite.
-
-**[NEU] Barde:** Ein Musikant spielt beim Bankett ein altes, einfaches Volkslied. Für einen Moment setzt der Herzschlag des Barden aus – er kennt diese Melodie, obwohl er schwören würde, sie nie zuvor gehört zu haben. Ein kurzes, unerklärliches Bild blitzt auf (deine Wahl: ein Gesicht, ein Ort, ein Name, der sofort wieder verblasst) und ist genauso schnell wieder weg. Niemand außer ihm merkt etwas.
-
-In der Nacht haben alle Spieler den gleichen Traum.
-
----
-## 6. Der Traum
-
-In der Nacht haben alle den gleichen Traum.
-
-Die Charaktere stehen im Wald.
-Es ist Nacht.
-Kein Wind.
-Keine Tiere.
-Nur Stille.
-
-Zwischen den Bäumen erscheint ein gewaltiger Baum.
-Seine Wurzeln reichen tief in die Erde.
-Seine Äste verschwinden im Sternenhimmel.
-
-Die Wurzeln des Baumes sind von schwarzen Adern durchzogen.
-Etwas kriecht durch sie hindurch.
-Wie Tinte.
-Wie Schatten.
-Wie Krankheit.
-
-Dann hören sie verschiedene Stimmen.
-
-Stimmen ertönen
-#### Kleriker
-> „Dein Blut kennt diese Dunkelheit."
-
-Er spürt wie eine dunkle Energie durch seinen Körper zieht
-
-#### Paladin
-Eine dunkle Gestalt mit dem Gesicht des Vaters sagt:
-> „Rache wird dich nicht retten."
-
-Wilder Zorn durchströmt seinen Körper aber er kann sich nicht bewegen
-
-#### Zauberer
-Er sieht Runen, die im Lichte des Mondes zu funkeln scheinen.
-Sie leuchten auf den schwarzen Wurzeln.
-
-### Barde
-Er hört eine Melodie aus den Blättern des Baumes.
-Ein Lied.
-Er kennt die Melodie.
-Doch er weiß nicht warum.
-Kurz bevor er aufwacht hört er, wie die Melodie zu ihm sagt:
-> „Du kennst mich, ich bin ein Teil von dir."
-
-**[NEU]** *(Die Melodie im Traum ist bewusst dieselbe wie die, die er beim Bankett gehört hat – sollte den Spielern nicht erklärt, aber von dir als SL im Hinterkopf behalten werden.)*
-
-> ℹ️ Der Hexenmeister-Part des Traums („Die Schatten in den Wurzeln flüstern: Du hast uns gewählt, wir dienen dir und du uns.") entfällt für Session 1, da er nicht dabei ist. Wenn er in Session 2 zur Gruppe stößt, sollte er diesen Traum-Moment nachträglich als eigene, isolierte Vision bekommen (z. B. in der Nacht, bevor er die Gruppe trifft) – das erklärt gleichzeitig, warum er unabhängig von den anderen ebenfalls schon "gerufen" wurde.
-
-### Das Ende des Traums
-
-Die schwarze Krankheit erreicht den Stamm.
-Der Baum beginnt zu sterben.
-Dann öffnet sich der Stamm und tiefe Finsternis umschließt die Gruppe.
-Alle wachen gleichzeitig auf.
-
-Schweißgebadet.
+ Nach der Rettung lädt @Berthold Auenmark die Gruppe zum Frühstück in seinem Haus ein.
 
 ---
 
-# 7. Frühstück und Anfrage
+## 5. Angebot und Aufbruch
 
-Beim Frühstück erzählen die Charaktere vom Traum.
+@[[Serak Veyn]] Beim Essen bemerkt der Kleriker, wie sich Gespräche verstummen, wenn er sich nähert, und wie manche Blicke zu lange auf seinen Hörnern / seiner Tiefling-Erscheinung verweilen. Ein Kind wird von seiner Mutter sanft, aber bestimmt weggezogen, als es neugierig auf ihn zugehen will. Niemand sagt etwas offen Feindseliges – das Misstrauen ist leise, aber spürbar. Optional: Ein etwas angetrunkener Dorfbewohner murmelt „...als ob sowas Glück bringt" in Hörweite.
 
-Dann stellt sich heraus:
-> Alle hatten denselben Traum.
-
-Jetzt haben die Spieler selbst einen Grund, weiterzuforschen.
-
-Der Bürgermeister erklärt:
+Der Dorfälteste erklärt:
 - Die Angriffe werden schlimmer.
 - Jäger verschwinden.
 - Holzfäller verschwinden.
 - Händler meiden die Region.
 
-**[NEU]** Auf Nachfrage (oder von sich aus, wenn die Stimmung passt) gibt der Bürgermeister unumwunden zu, dass viele im Dorf den Waldelfen aus Lorathiel die Schuld geben: „Sie mögen es nicht, dass wir roden und jagen. Manche sagen, das hier ist ihre Rache." Er selbst klingt unsicher, ob er das glaubt, warnt die Gruppe aber, dass die Stimmung im Dorf gegen die Waldelfen kippt und das noch Ärger geben könnte, sollte sich das bewahrheiten – oder auch, wenn nicht.
+Auf Nachfrage (oder von sich aus, wenn die Stimmung passt) gibt der Bürgermeister unumwunden zu, dass viele im Dorf den Bewohnern des Waldes die Schuld geben: „Sie mögen es nicht, dass wir roden und jagen. Manche sagen, das hier ist ihre Rache." Er selbst klingt unsicher, ob er das glaubt, warnt die Gruppe aber, dass die Stimmung im Dorf gegen die [[Waldelfen]] kippt und das noch Ärger geben könnte.
 
-Er bietet:
-- Gold
-- Versorgung
-- Kartenmaterial
-- Empfehlungsschreiben
-
-wenn die Gruppe die Ursache findet.
-
-Ein Waldläufer wurde kurz vor seinem Tod gefunden.
+Der Holzfäller @Mathis Dünnholz kommt in den Raum, da er im Wald einen toten [[Waldläufer]] gefunden hat, der die Veränderngen des Waldes untersuchen wollte. Er hatte etwas bei sich:
 
 Er hat etwas in ein Stück Holz geritzt:
 > „Es kommen aus dem Wald."
@@ -171,4 +83,21 @@ Er hat etwas in ein Stück Holz geritzt:
 Auf der Rückseite:
 > „Lorath..."
 
-Mehr konnte er nicht schreiben.
+„Es gibt noch etwas. Ich habe es bisher für mich behalten, aber ihr solltet es wissen. Nächste Woche sollen Truppen von Stadtwache und Templer der [[Solyra]] aufbrechen. Sie sollen die Ursache der Angriffe ausfindig machen und vernichten.“
+
+Er reibt sich die Stirn.
+
+„Ich sehe das mit Angst. Soldaten im Wald, die suchen und zerstören, ohne zu wissen, was sie jagen. Das wäre das Ende des letzten bisschen Friedens, den wir noch haben. Der Wald würde darunter leiden, die Tiere, alles. Und die [[Waldelfen]] würden es nicht hinnehmen.“
+
+Der Dorfälteste Frage die Gruppe, ob sie den Ursachen auf den Grund gehen könnte und bietet den Spielern:
+- Gold
+- Versorgung
+- Kartenmaterial
+- Empfehlungsschreiben
+wenn die Gruppe die Ursache findet.
+
+Die Gruppe kann noch ein paar Nächte im Haus des Dorfältesten bleiben, wenn sie möchte.
+
+---
+
+**Barde:**Hört aus einem Haus im Dorf wie jemand spielt ein altes, einfaches Volkslied. Für einen Moment setzt der Herzschlag des Barden aus – er kennt diese Melodie, obwohl er schwören würde, sie nie zuvor gehört zu haben. Ein kurzes, unerklärliches Bild blitzt auf (deine Wahl: ein Gesicht, ein Ort, ein Name, der sofort wieder verblasst) und ist genauso schnell wieder weg. Niemand außer ihm merkt etwas.

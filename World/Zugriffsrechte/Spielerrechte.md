@@ -54,7 +54,7 @@ erstellt: 2026-11-05
 **username:** Markus
 **role**: player
 **charaktere**:
-- [[Revolverheld]]
+- [[Gaius Corvin]]
 - [[Bruder Markus]]
 **kampangen:**
 	- [[Schatten der Zeit]]
@@ -75,7 +75,7 @@ erstellt: 2026-11-05
 **username:** Hartmut
 **role**: player
 **charaktere**:
-- [[Tristan schuhmacher]]
+- [[Tristan Schuhmacher]]
 - [[Eldric Feldhain]]
 **kampangen:**
 	- [[Vor dem ewigen Packt]]
@@ -97,7 +97,7 @@ erstellt: 2026-11-05
 **username:**  Timo
 **role**: player
 **charaktere**:
-- [[Dunkelelf Magier]]
+- [[Eins ol Gaun]]
 - [[Joram Lumarsson]]
 **kampangen:**
 	- [[Vor dem ewigen Packt]]

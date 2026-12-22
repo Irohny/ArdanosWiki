@@ -41,7 +41,7 @@ Sie ist ein Wächter im **ewigen Schlaf**.
 
 ### [[Nythariel, die Wurzel zwischen den Welten]]
 ![[weltenbaum_gemaelde.png|200]]
-Mitten in den tiefsten Regionen des [[Kaiserreich/Elmrath/Regionen/Dämmerwald/Dämmerwald]] steht Nythariel.
+Mitten in den tiefsten Regionen des [[Dämmerwald]] steht Nythariel.
 
 Sein Stamm ist breiter als jede Kathedrale des Kaiserreichs. Seine Krone verschwindet im ewigen Nebel über dem Wald. Seine Wurzeln durchziehen nicht nur die Erde – sie greifen in andere Ebenen wie Finger in Wasser.
 

@@ -45,7 +45,7 @@ Der **Orden der lautlosen Blüte** ist ein geheimer Mönchsorden, gegründet von
 - Verwendung von Duftnoten (Lotus, Bitterholz, Asche) als Codes untereinander
 ###  **Hauptquartier**
 ![[Schattenblütengarten]]
-* Ein verstecktes Kloster tief unter einer verlassenen Stadt im [[Kaiserreich/Elmrath/Regionen/Dämmerwald/Dämmerwald]] am Rande des [[Schwarzklamm]] Gebirgskette.
+* Ein verstecktes Kloster tief unter einer verlassenen Stadt im [[Dämmerwald]] am Rande des [[Schwarzklamm]] Gebirgskette.
 
 ## Organisation
 ![[Ersten Blüte]]

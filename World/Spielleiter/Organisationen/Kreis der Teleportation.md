@@ -52,7 +52,7 @@ sichtbarkeit: []
 - Halle der Ahnen - [[Dûm-Khadrak]], [[Schwarzklamm]]
 - [[Volgrin]] Tempel vor den [[Khazul-Vuldur]], [[Schwarzklamm]]
 - Siedlung am [[Morgenfels]]
-- Elfenstadt im [[Kaiserreich/Elmrath/Regionen/Dämmerwald/Dämmerwald]]
+- Elfenstadt im [[Dämmerwald]]
 ### Nicht benutzbare Kreise
 - Halle des [[Tharun Flammenbund]]
 - Hallen von [[Sashara Morgenfall]]

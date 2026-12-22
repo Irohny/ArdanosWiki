@@ -12,14 +12,14 @@ zeit_von_jahr:
 zeit_bis_jahr:
 erstellt: 2026-11-01
 geaendert: 2026-11-01
-stufe: "1 (200 EP)"
-volk: "Mensch"
-gesinnung: "Rechtschaffen Neutral"
+stufe: "1"
+volk: Mensch
+gesinnung: Rechtschaffen Neutral
 ruestungsklasse: 14
 grundlage: "#Homebrew"
 sichtbarkeit: []
 ---
-# Rebellenfeldwebel 🔶
+# Rebellenfeldwebel
 - **Grundlage:** #Homebrew
 - **Stufe/Herausfordungsgrad:** 1 (200 EP)
 - **Volk:** Mensch

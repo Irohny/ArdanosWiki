@@ -2,6 +2,7 @@
 typ: NPC
 status: draft
 kampagne:
+  - "[[Das Fass von Wurzelholm]]"
 region:
 tags: []
 zeit_text:
@@ -51,7 +52,7 @@ _[[Gustaf Courbette]], um 2484 n.d.D._
 ## **Aktionen**
 ### **Standard:**
 - #### **Vergorender Met** (Fernkampf Angriff)
-	- **+6 Angriff**, 9 m/18 m Reichweite  
+	- **+6 Angriff**, 9 m/18 m Reichweite  
 	- **Schaden:** 3d6 (Säure)  
 	- **Zusatz:** SG 15 KON-Rettungswurf oder negativer Effekt (Blindheit)
  
@@ -61,7 +62,7 @@ _[[Gustaf Courbette]], um 2484 n.d.D._
 ### **Spezialfähigkeiten:**
 - #### Trank des Hopfensegens (2/Tag)
 	- **Effekt:** Vorteil auf Angriffe + 1d8 temporäre TP (1 Minute)
-	- Reichweite: 9 m
+	- Reichweite: 9 m
 
 - #### Rauchtrank (1/Tag)
 	- **Effekt:** *Nebelwolke* (SG 15), 6m Radius, 1 Minute
@@ -109,3 +110,6 @@ Er zieht von Stadt zu Stadt, von Taverne zu Taverne, immer auf der Suche nach ne
 
 
 
+
+
+---

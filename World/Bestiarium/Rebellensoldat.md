@@ -12,16 +12,16 @@ zeit_von_jahr:
 zeit_bis_jahr:
 erstellt: 2026-11-01
 geaendert: 2026-11-01
-stufe: "1/4 (50 EP)"
-volk: "Mensch"
-gesinnung: "Neutral"
+stufe: 1/4
+volk: Mensch
+gesinnung: Neutral
 ruestungsklasse: 13
 grundlage: "#Homebrew"
 sichtbarkeit: []
 ---
-# Rebellensoldat 🔶
+# Rebellensoldat
 - **Grundlage:** #Homebrew
-- **Stufe/Herausfordungsgrad:** 1/4 (50 EP)
+- **Stufe/Herausfordungsgrad:** 1/4
 - **Volk:** Mensch
 - **Herkunft:** [[Drakmora]], Heer der [[van Harl]]s
 - **Klasse:** Soldat

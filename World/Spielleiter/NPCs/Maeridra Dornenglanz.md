@@ -7,7 +7,7 @@ tags: []
 zeit_text:
 zeit_von_jahr:
 zeit_bis_jahr:
-erstellt:
+erstellt: 2026-12-22
 geaendert:
 sichtbarkeit: []
 ---
@@ -17,6 +17,7 @@ sichtbarkeit: []
 **Verbündete:** [[Reodemus]]  
 **Aktueller Körper:** [[Nyssara Elenvyre]]
 
+![[MaeridraDornenglanz.jpg|300]]
 **Herkunft**
 
 Maeridra Dornenglanz war einst eine der drei großen Bestien der Feywild – Wesen von grenzenlosem Hunger und uralter Macht, die ganze Reiche mit ihrer bloßen Anwesenheit verzehrten. Gemeinsam mit [[Thal'Aruun die Gläserne Königin]] und [[Myzzarith das Sternblut]] herrschte sie über eine Ära des Schreckens, bis [[Caelumbran der Letzte Sternenschmied]] die drei mit eigens geschmiedeten Artefakten bannte: Maeridra in das [[Schattenherz]], Thal'Aruun in das [[Herz der Tiefe]] und Myzzarith in den [[Sternensplitter]].

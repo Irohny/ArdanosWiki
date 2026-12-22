@@ -52,6 +52,6 @@ Die meisten Erzmagier halten sich nicht in der Akademie auf. Der Zirkel ist oft 
 - [[Tharun Flammenbund]]: in der Gegend des Vulkans [[Moragul]]
 - [[Sashara Morgenfall]]: in den Drachengründen
 - [[Velgrin Dämmermark]]: meist auf Forschungsreisen im [[Schattenlicht]]
-- [[Lysira Weidenflair]]: im [[Kaiserreich/Elmrath/Regionen/Dämmerwald/Dämmerwald|Dämmerwald]]
+- [[Lysira Weidenflair]]: im [[Dämmerwald|Dämmerwald]]
 - [[Nytheas Schattenquell]]: auf den Inseln
 - [[Quillis Kupferfuß]]: unterwegs, Aufenthalt unbekannt
