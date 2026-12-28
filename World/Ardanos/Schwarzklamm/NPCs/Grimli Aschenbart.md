@@ -30,7 +30,7 @@ sichtbarkeit: []
 
 ## Beschreibung und Auftreten
 
-![[GrimliAschebart.jpeg|300]]
+![[GrimliAshbeard.jpg|300]]
 _[[Jandrak Matejkor]], um 2470 n.d.D._
 
 [[Grimli Aschenbart]] ist ein erfahrener Diplomat und Botschafter, der für die schwierigen Verhandlungen mit anderen Fuerstentuemern eingesetzt wird.

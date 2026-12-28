@@ -30,7 +30,7 @@ sichtbarkeit: []
 
 ## Beschreibung und Auftreten
 
-![[ThavosWindzunge.jpg|200]]
+![[ThavosWindtongue.jpg|300]]
 _[[Gustaf Courbette]], 2482 n.d.D._
 
 [[Thavos Windzunge]] ist der zauberkundige Navigator der [[Windhexe]] und

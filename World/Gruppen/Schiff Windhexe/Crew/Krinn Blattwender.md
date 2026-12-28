@@ -31,7 +31,7 @@ sichtbarkeit: []
 
 ## Beschreibung und Auftreten
 
-![[KrinnBlatwender.jpg|200]]
+![[KrinnLeafturner.jpg|200]]
 _[[Gustaf Courbette]], 2482 n.d.D._
 
 [[Krinn Blattwender]] ist der Koch und Quartiermeister der [[Windhexe]] und

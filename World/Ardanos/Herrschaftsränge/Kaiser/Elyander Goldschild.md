@@ -8,10 +8,12 @@ tags: []
 zeit_text:
 zeit_von_jahr:
 zeit_bis_jahr:
-erstellt:
+erstellt: 2026-12-28
 geaendert:
 sichtbarkeit: []
 ---
+![[ElyanderGoldshield.jpg|300]]
+
 - **Rufname / Beiname:** Der Einiger
 - **Titel / Amt:** [[Kaiser]] von [[Ardanos]]
 - **Haus / Dynastie:** Goldschild

@@ -58,7 +58,7 @@ Er hat bereits unzählige Menschenleben geopfert und die moralische Schuld liegt
 **Falsche Spuren:** Die Bettler haben die „schwarzen Hunde“ erfunden, damit man ihnen zuhört. Die Piraten der [[Gischtgeborenen]] entführen nur Seeleute, keine Bettler. Die Gruppe muss in der Stadt den [[Überblick]] bewahren, da viele Parteien ihre Interessen ausleben.
 
 ## [[Nebelhafen]] in Kürze
-
+![[Nebelhafen.jpg|300]]
 [[Nebelhafen]] ist eine bedeutende Hafenstadt an der Mündung des [[Graldrim]] und eine der wichtigsten Handelsstädte des Fürstentums [[Mariven]]. Hier endet die [[Große Bernsteinstraße]], die wichtigste Handelsstraße entlang der Küste zur Hauptstadt des Reiches [[Luminara]]. Der Händlerrat von [[Mariven]] unterhält eine Niederlassung, das Leuchtfeuer des Ocyra-Tempels weist Schiffen durch den Nebel. Hinter den Kais liegt ein Labyrinth aus Gassen, in dem Schmuggler und Agenten Geschäfte machen. Die Viertel der Stadt lassen sich wie folgt einordnen:
 
 - **[[Nebelwinkel]]:** dicht, dunkel und arm, zwischen dem Großen Hafen und dem [[Schattenkai]]. An den Hausecken stehen Zeichen der Schmugglerbanden.

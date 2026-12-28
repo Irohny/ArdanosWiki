@@ -31,7 +31,7 @@ sichtbarkeit: []
 
 ## Beschreibung und Auftreten
 
-![[Federbart.jpg|200]]
+![[Featherbeard.jpg|300]]
 _[[Gustaf Courbette]], 2482 n.d.D._
 
 [[Federbart]], von der Crew gerne "Prinz" genannt, dient der [[Windhexe]]

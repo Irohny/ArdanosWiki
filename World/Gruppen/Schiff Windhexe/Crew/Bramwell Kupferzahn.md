@@ -31,7 +31,7 @@ sichtbarkeit: []
 
 ## Beschreibung und Auftreten
 
-![[BRamwellKupferzahn.jpg|200]]
+![[BramwellCopper-tooth.jpg|200]]
 _[[Gustaf Courbette]], 2482 n.d.D._
 
 [[Bramwell Kupferzahn]] ist der zankende, aber verlässliche

@@ -12,5 +12,5 @@ erstellt:
 geaendert:
 sichtbarkeit: []
 ---
-alis [[Selvian Korth]]
 Ausbilder und Lehrmeister der [[Tashiro'en]]
+![[ShienValtrok.jpg|300]]

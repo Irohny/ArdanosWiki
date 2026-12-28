@@ -12,6 +12,7 @@ erstellt:
 geaendert:
 sichtbarkeit: []
 ---
+![[EdranDeepstream.jpg|300]]
 - **Rufname / Beiname:**
 - **Titel / Amt:** [[Ritter]] Paladin von [[Elyander Goldschild]]
 - **Haus / Dynastie:**

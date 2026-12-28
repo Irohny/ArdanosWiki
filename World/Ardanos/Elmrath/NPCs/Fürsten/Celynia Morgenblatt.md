@@ -14,6 +14,7 @@ erstellt: 2026-11-03
 geaendert:
 sichtbarkeit: []
 ---
+![[CelyniaMorgenblatt.jpg|300]]
 - **Rufname / Beiname:** Die Friedensbotin _(erst nach dem Paktfest von Len'yrel)_
 - **Titel / Amt:** Waldelfische Vermittlerin, spätere Fürstin von [[Elmrath]]
 - **Haus / Dynastie:** Morgenblatt

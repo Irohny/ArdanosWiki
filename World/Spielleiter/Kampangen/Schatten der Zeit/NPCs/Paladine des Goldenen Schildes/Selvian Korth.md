@@ -12,6 +12,7 @@ erstellt: 2026-11-09
 geaendert:
 sichtbarkeit: []
 ---
+![[SelvianKorth.jpg|300]]
 - **Rufname / Beiname:** alias [[Shien Valtrok]]
 - **Titel / Amt:** [[Ritter]] Paladin von [[Elyander Goldschild]]
 - **Haus / Dynastie:**

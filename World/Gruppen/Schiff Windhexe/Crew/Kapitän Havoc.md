@@ -8,7 +8,7 @@ tags: []
 zeit_text:
 zeit_von_jahr:
 zeit_bis_jahr:
-erstellt:
+erstellt: 2026-12-28
 geaendert:
 sichtbarkeit: []
 ---
@@ -33,7 +33,7 @@ sichtbarkeit: []
 
 ## Beschreibung und Auftreten
 
-![[KapitanHavoc.png|250]]
+![[Havoc.jpg|250]]
 _[[Gustaf Courbette]], 2482 n.d.D._
 
 Alarian "Havoc" Faelir ist der charismatische Kapitaen der [[Windhexe]],

@@ -9,10 +9,11 @@ tags: []
 zeit_text:
 zeit_von_jahr:
 zeit_bis_jahr:
-erstellt:
+erstellt: 2026-12-27
 geaendert:
 sichtbarkeit: []
 ---
+- ![[VarielDhoran.jpg|300]]
 - Stats [[Der Namensnehmer]]
 - Oberster Bibliothekar in [[Lorathiel]]
 - Leiter der dunklen Weisen der Erben der Nacht

@@ -1,5 +1,7 @@
 [
-  "automatic-linker",
+  "obsidian-linter",
+  "obsidian-kanban",
+  "obsidian-tracker",
   "obsidian-local-rest-api",
-  "obsidian-linter"
+  "auto-linker"
 ]

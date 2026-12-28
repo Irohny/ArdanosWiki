@@ -13,6 +13,8 @@ erstellt: 2026-11-04
 geaendert: 2026-11-19
 sichtbarkeit: []
 ---
+![[LuravainElaris.jpg|300]]
+
 - Hoheprister im Tempel der Waldelfen von [[Lorathiel]]
 - Forschte viel den der Magie der Exisitenzebenen
 - Fand bei seinen Forschungen heraus, dass die macht der Finsternis bei der erschaffung der Existenzebenen geteilt wurde, sodass die Macht des Chaos in der [[Schleierwelt]] und die Macht des Todes im [[Schattenlicht]] exisitieren
